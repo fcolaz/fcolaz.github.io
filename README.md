@@ -8,7 +8,7 @@ Personal page of Francisco Lázaro, served by GitHub Pages.
    (fields are explained at the top of the file; `topics` decides which research page lists it).
 2. **News** – add a line to `data/news.yml`.
 3. **Text** – edit the templates in `src/` (`_header.html`, `_footer.html` and `_head.html` are shared by all pages).
-4. Rebuild and commit (this also regenerates `bib/*.bib` and `publications.bib`) the generated pages:
+4. Rebuild and commit (this also regenerates `bib/*.bib`, `publications.bib` and `sitemap.xml`) the generated pages:
 
 ```bash
 pip install pyyaml      # once

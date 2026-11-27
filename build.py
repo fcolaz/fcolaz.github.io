@@ -8,6 +8,7 @@ Sources                         ->  output (repo root, served by GitHub Pages)
   data/publications.yml         ->  publication lists on every page
   data/news.yml                 ->  "News" list on the home page
                                 ->  bib/<key>.bib and publications.bib (BibTeX)
+  every page in src/            ->  sitemap.xml (robots.txt is static and points to it)
 
 Markers recognised inside templates:
   <!-- PUBLICATIONS -->                    all publications, grouped by type
@@ -29,6 +30,7 @@ except ImportError:
     sys.exit("PyYAML is missing:  pip install pyyaml")
 
 ROOT = pathlib.Path(__file__).resolve().parent
+SITE = "https://fcolaz.github.io/"
 ME = "F. Lázaro"
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 SECTIONS = [("preprint", "Preprints"), ("journal", "Journal articles"), ("conference", "Conference papers")]
@@ -239,6 +241,7 @@ def main():
         + "\n".join(bibtex(p) for p in ordered), encoding="utf-8")
     news = load("news.yml")
     year = str(datetime.date.today().year)
+    pages = []
     for src in sorted((ROOT / "src").glob("[!_]*.html")):
         page = src.read_text(encoding="utf-8")
         page = re.sub(r"<!-- INCLUDE ([\w-]+) -->",
@@ -249,8 +252,18 @@ def main():
         page = page.replace("<!-- NEWS -->", render_news(news))
         page = page.replace("<!-- PUBCOUNT -->", str(len(pubs)))
         page = page.replace("{{year}}", year)
+        url = SITE if src.stem == "index" else SITE + src.name
+        page = page.replace("</head>", f'<link rel="canonical" href="{url}">\n</head>', 1)
+        pages.append(url)
         (ROOT / src.name).write_text(page, encoding="utf-8")
         print("built", src.name)
+    pages.sort(key=lambda u: (u != SITE, u))
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"  <url><loc>{u}</loc></url>\n" for u in pages)
+        + "</urlset>\n", encoding="utf-8")
+    print("built sitemap.xml")
 
 
 if __name__ == "__main__":
