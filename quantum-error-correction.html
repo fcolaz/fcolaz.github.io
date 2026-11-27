@@ -1,95 +1,64 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Quantum Error Correction</title>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-        <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-        
-        <style>
-        html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
-        </style>
-        </head>
-<body class="w3-light-grey">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Francisco Lázaro">
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e6b73'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='bold' fill='white' text-anchor='middle'%3EFL%3C/text%3E%3C/svg%3E">
 
-    <div class="w3-content w3-margin-top" style="max-width:1200px;">
-        <div class="w3-container w3-card w3-white w3-padding-16">
-            <h2 class="w3-text-grey"><i class="fa fa-flask fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Quantum Error Correction</h2>
-            <p>Here is a list of materials I have authored in the topic of  quantum error correction:
-           
-        </div>
-    </div>
+<title>Quantum error correction · Francisco Lázaro</title>
+<meta name="description" content="Research on quantum error correction by Francisco Lázaro and his group at DLR: decoders, noise models and quantum code constructions.">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Francisco Lázaro</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" data-nav="index">Home</a>
+      <a href="quantum-error-correction.html" data-nav="quantum-error-correction" aria-current="page">Quantum error correction</a>
+      <a href="publications.html" data-nav="publications">Publications</a>
+    </nav>
+  </div>
+</header>
 
-    <div class="w3-content w3-margin-top w3-white w3-padding-16" style="max-width:1200px;">
-        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-book fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Publications</h2>        
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Preprints</b></h5>
-          <div class="csl-bib-body" style="line-height: 1.35; ">
-            <div class="csl-entry" style="clear: left; ">
-              <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;"><i class="fa fa-book" aria-hidden="true"></i></div>
-              <div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">S. Tinelli, F. Lázaro, and F. García Herrero, "Non-binary detector error models,” <i>arXiv:2611.26395</i>, Nov. 2026. [Online]. Available: <a href="https://arxiv.org/abs/2611.26395">https://arxiv.org/abs/2611.26395</a>.</div>
-            </div>
-            <!-- -->
-            <div class="csl-entry" style="clear: left; ">
-              <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;"><i class="fa fa-book" aria-hidden="true"></i></div>
-              <div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">A. Baldelli, F. Lázaro, D. Orsucci, and M. Battaglioni, "Quantum cyclic XYZ stabilizer codes,” <i>arXiv:2611.30654</i>, Nov. 2026. [Online]. Available: <a href="https://arxiv.org/abs/2611.30654">https://arxiv.org/abs/2611.30654</a>.</div>
-            </div>
-            <!-- -->
-            <div class="csl-entry" style="clear: left; ">
-              <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;"><i class="fa fa-book" aria-hidden="true"></i></div>
-              <div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">A. Kell, D. Herr, D. Bascones García, A. Paler, D. Orsucci, F. Lázaro, and F. García Herrero, "Real-time BP decoding of a high-rate QEC code,” <i>arXiv:2610.41413</i>, Oct. 2026. [Online]. Available: <a href="https://arxiv.org/abs/2610.41413">https://arxiv.org/abs/2610.41413</a>.</div>
-            </div>
-            <!-- -->
-            <div class="csl-entry" style="clear: left; ">
-              <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;"><i class="fa fa-book" aria-hidden="true"></i></div>
-              <div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">A. Baldelli, D. Orsucci, F. Lázaro, and M. Battaglioni, "Quantum XYZ stabilizer codes,” <i>arXiv:2607.14988</i>, Jul. 2026. [Online]. Available: <a href="https://arxiv.org/abs/2607.14988">https://arxiv.org/abs/2607.14988</a>.</div>
-            </div>
-            <!-- -->
-            <div class="csl-entry" style="clear: left; ">
-              <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;"><i class="fa fa-book" aria-hidden="true"></i></div>
-              <div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">L. Menti and F. Lázaro, "Neural belief-matching decoding for topological quantum error correction codes,” <i>arXiv:2603.21730</i>, Mar. 2026. [Online]. Available: <a href="https://arxiv.org/abs/2603.21730">https://arxiv.org/abs/2603.21730</a>.</div>
-            </div>
-            <!-- -->
-            <div class="csl-entry" style="clear: left; ">
-              <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;"><i class="fa fa-book" aria-hidden="true"></i></div>
-              <div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">P. Hack, L. Menti, F. Lázaro, and A. Paler, "Achieving thresholds via standalone belief propagation on surface codes,” <i>arXiv:2603.05381</i>, Mar. 2026. [Online]. Available: <a href="https://arxiv.org/abs/2603.05381">https://arxiv.org/abs/2603.05381</a>.</div>
-            </div>
-            <!-- -->
-            <hr>
-          </div>
-        </div>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Journal</b></h5>
-          <div class="csl-bib-body" style="line-height: 1.35; ">
-            <div class="csl-entry" style="clear: left; ">
-              <!-- --> 
-              <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">
-                <i class="fa fa-book" aria-hidden="true"></i></div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;"
-                >D. Ostrev, D. Orsucci, F. Lázaro, and B. Matuz, "Classical product code constructions for quantum Calderbank-Shor-Steane codes,” 
-                <i>Quantum</i>, vol. 8,  p. 1420, Jul 2024, doi: <a href="https://quantum-journal.org/papers/q-2024-07-22-1420/">10.22331/q-2024-07-22-1420</a>, 
-                <a href="https://arxiv.org/pdf/2209.13474"> arXiv</a>.</div>              
-              </div>
-              <!-- --> 
-              <div class="csl-entry" style="clear: left; ">
-                <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">
-                  <i class="fa fa-book" aria-hidden="true"></i></div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;"
-                  >A. Cumitini, S. Tinelli, B. Matuz,  F. Lázaro, and L. Barletta, "Optimal Single-Shot Decoding of Quantum Codes,” 
-                  <i>IEEE Communication Letters</i>, vol. 28, no. 6,   pp. 1243--1247, Jun 2024, doi: <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10477410">10.1109/LCOMM.2024.3380079</a>
-                  , <a href="https://arxiv.org/pdf/2310.18138"> arXiv</a>.</div>
-              </div>
-              <hr>     
-          </div>
-        </div>
-    </div>
-    
-    <footer class="w3-container w3-teal w3-center w3-margin-top">
-        <p>
-          <a href="index.html" class="w3-button w3-white w3-round w3-margin-top">Back to Home</a>
-      </p>
-      <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
-      </footer>
-      
-      </body>
-      </html>
+<main id="main" class="wrap">
+
+  <div class="page-head">
+    <h1>Quantum error correction</h1>
+    <p>Current research focus of my group at DLR</p>
+  </div>
+  <section>
+    <p class="lead">Quantum computers will only become useful once errors can be detected and corrected faster than they occur. Our work brings tools from classical channel coding to this problem, with an eye on what can actually run in hardware.</p>
+    <h3>Decoding</h3>
+    <p>Belief-propagation (BP) decoders are fast and parallel, but on topological codes such as the surface code they normally fail. We develop BP variants that reach a threshold on their own, combine (neural) BP with matching to cut the cost of the slower decoder, study single-shot decoding with faulty syndrome measurements, and build real-time FPGA decoders for high-rate quantum LDPC codes.</p>
+    <h3>Noise models for fault-tolerant circuits</h3>
+    <p>Syndrome-extraction circuits are faulty themselves. We work on detector error models that describe circuit-level noise more faithfully and lead to smaller decoding graphs and better decoding performance.</p>
+    <h3>Code constructions</h3>
+    <p>We study quantum codes built from classical ones: product constructions for CSS codes, and XYZ stabilizer codes, which use X-, Y- and Z-type checks and go beyond the CSS framework.</p>
+  </section>
+  <section>
+    <h2>Publications</h2>
+    <h3 class="pub-heading">Preprints <span class="count">6</span></h3>
+<ol class="pubs"><li class="pub"><span class="pub-title">Non-binary detector error models</span><span class="pub-authors">S. Tinelli, <strong>F. Lázaro</strong>, and F. García Herrero</span><span class="pub-venue"><em>arXiv:2611.26395</em>, Nov 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2611.26395">arXiv</a></span></li>
+<li class="pub"><span class="pub-title">Quantum cyclic XYZ stabilizer codes</span><span class="pub-authors">A. Baldelli, <strong>F. Lázaro</strong>, D. Orsucci, and M. Battaglioni</span><span class="pub-venue"><em>arXiv:2611.30654</em>, Nov 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2611.30654">arXiv</a></span></li>
+<li class="pub"><span class="pub-title">Real-time BP decoding of a high-rate QEC code</span><span class="pub-authors">A. Kell, D. Herr, D. Bascones García, A. Paler, D. Orsucci, <strong>F. Lázaro</strong>, and F. García Herrero</span><span class="pub-venue"><em>arXiv:2610.41413</em>, Oct 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2610.41413">arXiv</a></span></li>
+<li class="pub"><span class="pub-title">Quantum XYZ stabilizer codes</span><span class="pub-authors">A. Baldelli, D. Orsucci, <strong>F. Lázaro</strong>, and M. Battaglioni</span><span class="pub-venue"><em>arXiv:2607.14988</em>, Jul 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2607.14988">arXiv</a></span></li>
+<li class="pub"><span class="pub-title">Neural belief-matching decoding for topological quantum error correction codes</span><span class="pub-authors">L. Menti and <strong>F. Lázaro</strong></span><span class="pub-venue"><em>arXiv:2603.21730</em>, Mar 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2603.21730">arXiv</a></span></li>
+<li class="pub"><span class="pub-title">Achieving thresholds via standalone belief propagation on surface codes</span><span class="pub-authors">P. Hack, L. Menti, <strong>F. Lázaro</strong>, and A. Paler</span><span class="pub-venue"><em>arXiv:2603.05381</em>, Mar 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2603.05381">arXiv</a></span></li></ol>
+<h3 class="pub-heading">Journal articles <span class="count">2</span></h3>
+<ol class="pubs"><li class="pub"><span class="pub-title">Classical product code constructions for quantum Calderbank-Shor-Steane codes</span><span class="pub-authors">D. Ostrev, D. Orsucci, <strong>F. Lázaro</strong>, and B. Matuz</span><span class="pub-venue"><em>Quantum, vol. 8, p. 1420</em>, Jul 2024.</span><span class="pub-links"><a href="https://quantum-journal.org/papers/q-2024-07-22-1420/">DOI</a><a href="https://arxiv.org/abs/2209.13474">arXiv</a></span></li>
+<li class="pub"><span class="pub-title">Optimal Single-Shot Decoding of Quantum Codes</span><span class="pub-authors">A. Cumitini, S. Tinelli, B. Matuz, <strong>F. Lázaro</strong>, and L. Barletta</span><span class="pub-venue"><em>IEEE Communications Letters, vol. 28, no. 6, pp. 1243–1247</em>, Jun 2024.</span><span class="pub-links"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10477410">DOI</a><a href="https://arxiv.org/abs/2310.18138">arXiv</a></span></li></ol>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Francisco Lázaro · German Aerospace Center (DLR)</span>
+    <span><a href="mailto:Francisco.LazaroBlasco@dlr.de">Francisco.LazaroBlasco@dlr.de</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

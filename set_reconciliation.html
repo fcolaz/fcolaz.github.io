@@ -1,92 +1,54 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Set Reconciliation</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-    <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    
-    <style>
-    html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
-    </style>
-    </head>
-<body class="w3-light-grey">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Francisco Lázaro">
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e6b73'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='bold' fill='white' text-anchor='middle'%3EFL%3C/text%3E%3C/svg%3E">
 
-    <div class="w3-content w3-margin-top" style="max-width:1200px;">
-        <div class="w3-container w3-card w3-white w3-padding-16">
-            <h2 class="w3-text-grey"><i class="fa fa-flask fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Set Reconciliation</h2>
-            <p>
-              Set reconciliation consists of efficiently synchronizing two datasets that may have differences, 
-              without requiring one party to send its entire set. This problem arises in various applications, including 
-              distributed databases, peer-to-peer networks, and data deduplication.
-          </p>
-          
-          <p>
-              My research focuses on efficient low-compleixty set reconciliation algorithms that are suitable for practical applications.
-          </p>
-      
-          <p>
-              Below is a collection of materials I have authored on set reconciliation:          
-        </div>
-    </div>
-    
-
-    <div class="w3-content w3-margin-top w3-white w3-padding-16" style="max-width:1200px;">
-        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-book fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Publications</h2>        
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Preprints</b></h5>
-          <div class="csl-bib-body" style="line-height: 1.35; ">
-            <div class="csl-entry" style="clear: left; ">
-              <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;"><i class="fa fa-book" aria-hidden="true"></i></div>
-              <div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">F. Lázaro and Č. Stefanović, "Tree algorithms for set reconciliation,” <i>arXiv:2509.02373</i>, Sep. 2025. [Online]. Available: <a href="https://arxiv.org/abs/2509.02373">https://arxiv.org/abs/2509.02373</a>.</div>
-            </div>
-            <!-- -->
-            <hr>
-          </div>
-        </div>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Journal</b></h5>
-          <div class="csl-bib-body" style="line-height: 1.35; ">
-            <div class="csl-entry" style="clear: left; ">
-              <div class="csl-entry" style="clear: left; ">
-                <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;"><i class="fa fa-book" aria-hidden="true"></i></div>
-                <div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">F. Lázaro and B. Matuz, "A rate-compatible solution to the set reconciliation problem,” 
-                <i>IEEE Transactions on Communications</i>, vol. 71, no. 10, Jul 2023, doi: <a href="https://ieeexplore.ieee.org/document/10185962">10.1109/TCOMM.2023.3296630</a>
-                , <a href="https://arxiv.org/pdf/2211.05472"> arXiv</a>.</div>                
-              </div>
-              <!-- -->       
-              <hr>                   
-          </div>
-        </div>
-      </div>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Conference</b></h5>
-          <div class="csl-bib-body" style="line-height: 1.35; ">
-            <div class="csl-entry" style="clear: left; ">
-              <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;"><i class="fa fa-book" aria-hidden="true"></i></div>
-              <div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;"> F. Lázaro and B. Matuz, "Irregular invertible Bloom look-up tables,”
-              <i>2021 Int. Symp. on Topics in Coding (ISTC)</i>, Montreal, QC, Canada, Sep 2021, doi: <a href="https://ieeexplore.ieee.org/abstract/document/9594198">10.1109/ISTC49272.2021.9594198</a>
-              </a>, <a href="https://arxiv.org/pdf/2107.02573"> arXiv</a>
-              </div>
-            </div>
-            <!-- --> 
-          </div>
-        </div>
-    </div>
+<title>Set reconciliation · Francisco Lázaro</title>
+<meta name="description" content="Set reconciliation research by Francisco Lázaro: low-complexity algorithms for synchronising similar data sets.">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Francisco Lázaro</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" data-nav="index">Home</a>
+      <a href="quantum-error-correction.html" data-nav="quantum-error-correction">Quantum error correction</a>
+      <a href="publications.html" data-nav="publications">Publications</a>
+    </nav>
   </div>
-</div>
+</header>
 
+<main id="main" class="wrap">
 
+  <div class="page-head">
+    <h1>Set reconciliation</h1>
+  </div>
+  <section>
+    <p class="lead">Set reconciliation means synchronising two data sets that differ in a few elements without one party sending its entire set. The problem appears in distributed databases, peer-to-peer networks, blockchain networks and data deduplication.</p>
+    <p>My work focuses on efficient, low-complexity set reconciliation algorithms that are practical for real applications, borrowing ideas from coding theory and from tree algorithms for random access.</p>
+  </section>
+  <section>
+    <h2>Publications</h2>
+    <h3 class="pub-heading">Preprints <span class="count">1</span></h3>
+<ol class="pubs"><li class="pub"><span class="pub-title">Tree algorithms for set reconciliation</span><span class="pub-authors"><strong>F. Lázaro</strong> and Č. Stefanović</span><span class="pub-venue"><em>arXiv:2509.02373</em>, Sep 2025.</span><span class="pub-links"><a href="https://arxiv.org/abs/2509.02373">arXiv</a></span></li></ol>
+<h3 class="pub-heading">Journal articles <span class="count">1</span></h3>
+<ol class="pubs"><li class="pub"><span class="pub-title">A rate-compatible solution to the set reconciliation problem</span><span class="pub-authors"><strong>F. Lázaro</strong> and B. Matuz</span><span class="pub-venue"><em>IEEE Transactions on Communications, vol. 71, no. 10</em>, Jul 2023.</span><span class="pub-links"><a href="https://ieeexplore.ieee.org/document/10185962">DOI</a><a href="https://arxiv.org/abs/2211.05472">arXiv</a></span></li></ol>
+<h3 class="pub-heading">Conference papers <span class="count">1</span></h3>
+<ol class="pubs"><li class="pub"><span class="pub-title">Irregular invertible Bloom look-up tables</span><span class="pub-authors"><strong>F. Lázaro</strong> and B. Matuz</span><span class="pub-venue"><em>2021 Int. Symp. on Topics in Coding (ISTC), Montreal, QC, Canada</em>, Sep 2021.</span><span class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/9594198">DOI</a><a href="https://arxiv.org/abs/2107.02573">arXiv</a></span></li></ol>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Francisco Lázaro · German Aerospace Center (DLR)</span>
+    <span><a href="mailto:Francisco.LazaroBlasco@dlr.de">Francisco.LazaroBlasco@dlr.de</a></span>
+  </div>
+</footer>
 
-
-  <footer class="w3-container w3-teal w3-center w3-margin-top">
-    <p>
-      <a href="index.html" class="w3-button w3-white w3-round w3-margin-top">Back to Home</a>
-  </p>
-  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
-  </footer>
-  
-  </body>
-  </html>
+</body>
+</html>

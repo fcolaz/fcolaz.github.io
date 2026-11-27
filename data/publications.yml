@@ -1,0 +1,470 @@
+# Publication list — single source for every page of the site.
+# Add a new paper at the top, then run:  python3 build.py
+#
+# Fields: type (preprint | journal | conference), authors, title, venue (omit for preprints),
+#         year, month, doi, url (publisher page), arxiv (id only), pdf (open copy), code (repo url),
+#         topics: any of qec, setrec, random-access, fountain, other
+#         note: optional short remark shown after the entry (e.g. "accepted at QCE 2026")
+- type: preprint
+  authors: S. Tinelli, F. Lázaro, and F. García Herrero
+  title: Non-binary detector error models
+  year: 2026
+  month: 11
+  arxiv: '2611.26395'
+  topics: [qec]
+- type: preprint
+  authors: A. Baldelli, F. Lázaro, D. Orsucci, and M. Battaglioni
+  title: Quantum cyclic XYZ stabilizer codes
+  year: 2026
+  month: 11
+  arxiv: '2611.30654'
+  topics: [qec]
+- type: preprint
+  authors: A. Kell, D. Herr, D. Bascones García, A. Paler, D. Orsucci, F. Lázaro, and F. García Herrero
+  title: Real-time BP decoding of a high-rate QEC code
+  year: 2026
+  month: 10
+  arxiv: '2610.41413'
+  topics: [qec]
+- type: preprint
+  authors: A. Baldelli, D. Orsucci, F. Lázaro, and M. Battaglioni
+  title: Quantum XYZ stabilizer codes
+  year: 2026
+  month: 7
+  arxiv: '2607.14988'
+  topics: [qec]
+- type: preprint
+  authors: L. Menti and F. Lázaro
+  title: Neural belief-matching decoding for topological quantum error correction codes
+  year: 2026
+  month: 3
+  arxiv: '2603.21730'
+  topics: [qec]
+- type: preprint
+  authors: P. Hack, L. Menti, F. Lázaro, and A. Paler
+  title: Achieving thresholds via standalone belief propagation on surface codes
+  year: 2026
+  month: 3
+  arxiv: '2603.05381'
+  topics: [qec]
+- type: journal
+  authors: K. Ngo, G. Durisi, A. Munari, F. Lázaro, and A. Graell i Amat
+  title: Timely status updates in slotted ALOHA networks with energy harvesting
+  venue: IEEE Transactions on Communications, vol. 73, no. 9, pp. 7288–7303
+  year: 2025
+  month: 9
+  doi: 10.1109/TCOMM.2025.3548035
+  url: https://doi.org/10.1109/TCOMM.2025.3548035
+  arxiv: '2404.18990'
+  topics: [random-access]
+- type: preprint
+  authors: F. Lázaro and Č. Stefanović
+  title: Tree algorithms for set reconciliation
+  year: 2025
+  month: 9
+  arxiv: '2509.02373'
+  topics: [setrec]
+- type: journal
+  authors: D. Ostrev, D. Orsucci, F. Lázaro, and B. Matuz
+  title: Classical product code constructions for quantum Calderbank-Shor-Steane codes
+  venue: Quantum, vol. 8, p. 1420
+  year: 2024
+  month: 7
+  doi: 10.22331/q-2024-07-22-1420
+  url: https://quantum-journal.org/papers/q-2024-07-22-1420/
+  arxiv: '2209.13474'
+  topics: [qec]
+- type: journal
+  authors: A. Cumitini, S. Tinelli, B. Matuz, F. Lázaro, and L. Barletta
+  title: Optimal Single-Shot Decoding of Quantum Codes
+  venue: IEEE Communications Letters, vol. 28, no. 6, pp. 1243–1247
+  year: 2024
+  month: 6
+  doi: 10.1109/LCOMM.2024.3380079
+  url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10477410
+  arxiv: '2310.18138'
+  topics: [qec]
+- type: journal
+  authors: A. Munari, F. Lázaro, G. Durisi, and G. Liva
+  title: 'The dynamic behavior of frameless ALOHA: Drift analysis, throughput, and age of information'
+  venue: IEEE Transactions on Communications, vol. 71, no. 12
+  year: 2023
+  month: 12
+  doi: 10.1109/TCOMM.2023.3307145
+  url: https://ieeexplore.ieee.org/abstract/document/10225599
+  arxiv: '2301.10078'
+  topics: [random-access]
+- type: conference
+  authors: K. Ngo, G. Durisi, A. Graell i Amat, A. Munari, and F. Lázaro
+  title: Age of Information in Slotted ALOHA With Energy Harvesting
+  venue: Globecom 2023, Kuala Lumpur, Malaysia
+  year: 2023
+  month: 12
+  doi: 10.1109/GLOBECOM54140.2023.10437622
+  url: https://ieeexplore.ieee.org/abstract/document/10437622
+  arxiv: '2310.00348'
+  topics: [random-access]
+- type: journal
+  authors: F. Lázaro and B. Matuz
+  title: A rate-compatible solution to the set reconciliation problem
+  venue: IEEE Transactions on Communications, vol. 71, no. 10
+  year: 2023
+  month: 7
+  doi: 10.1109/TCOMM.2023.3296630
+  url: https://ieeexplore.ieee.org/document/10185962
+  arxiv: '2211.05472'
+  topics: [setrec]
+- type: conference
+  authors: M. Liess, F. Lázaro, and A. Munari
+  title: Frame Synchronization Algorithms for Satellite Internet of Things Scenarios
+  venue: ASMS/SPSC 2022, Graz, Austria
+  year: 2022
+  month: 9
+  doi: 10.1109/ASMS/SPSC55670.2022.9914698
+  url: https://ieeexplore.ieee.org/abstract/document/9914698
+  pdf: https://elib.dlr.de/188434/1/Frame_synch.pdf
+  topics: [random-access]
+- type: conference
+  authors: A. Munari, F. Lázaro, G. Durisi, and G. Liva
+  title: An age of information characterization of frameless ALOHA
+  venue: 2021 Asilomar Conf. on Signals, Sys., and Comp., Pacific Grove, CA, USA
+  year: 2021
+  month: 11
+  doi: 10.1109/IEEECONF53345.2021.9723087
+  url: https://ieeexplore.ieee.org/abstract/document/9723087
+  arxiv: '2112.00491'
+  topics: [random-access]
+- type: journal
+  authors: F. Lázaro, R. Raulefs, H. Bartz, and T. Jerkovits
+  title: 'VDES R‐Mode: Vulnerability analysis and mitigation concepts'
+  venue: Int. J. Satellite Communications and Networking (Wiley)
+  year: 2021
+  month: 9
+  doi: 10.1002/sat.1427
+  url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sat.1427
+  topics: [other]
+- type: conference
+  authors: F. Lázaro and B. Matuz
+  title: Irregular invertible Bloom look-up tables
+  venue: 2021 Int. Symp. on Topics in Coding (ISTC), Montreal, QC, Canada
+  year: 2021
+  month: 9
+  doi: 10.1109/ISTC49272.2021.9594198
+  url: https://ieeexplore.ieee.org/abstract/document/9594198
+  arxiv: '2107.02573'
+  topics: [setrec]
+- type: journal
+  authors: F. Lázaro, G. Liva, G. Bauch, and E. Paolini
+  title: Bounds on the error probability of Raptor codes under maximum likelihood decoding
+  venue: IEEE Transactions on Information Theory, vol. 67, no. 3
+  year: 2021
+  month: 3
+  doi: 10.1109/TIT.2020.3049061
+  url: https://ieeexplore.ieee.org/abstract/document/9312617
+  arxiv: '1809.01515'
+  topics: [fountain]
+- type: journal
+  authors: F. Lázaro, Č. Stefanović, and P. Popovski
+  title: Reliability-Latency Performance of Frameless ALOHA With and Without Feedback
+  venue: IEEE Transactions on Communications, vol. 68, no. 10, pp. 6302–6316
+  year: 2020
+  month: 10
+  doi: 10.1109/TCOMM.2020.3007793
+  url: https://ieeexplore.ieee.org/abstract/document/9134817
+  arxiv: '1907.06383'
+  topics: [random-access]
+- type: conference
+  authors: F. Lázaro, A. Graell i Amat, G. Liva, and B. Matuz
+  title: Symbol message passing decoding of nonbinary low-density parity-check codes
+  venue: Globecom 2019, Waikoloa, HI, USA
+  year: 2019
+  month: 12
+  doi: 10.1109/GLOBECOM38437.2019.9013601
+  url: https://ieeexplore.ieee.org/abstract/document/9013601
+  arxiv: '1906.02537'
+  topics: [other]
+- type: conference
+  authors: E. Ben Yacoub, F. Lázaro, A. Graell i Amat, and G. Liva
+  title: Symbol message passing decoding of nonbinary spatially-coupled low-density parity-check codes
+  venue: 2019 AEIT International Annual Conference, Florence, Italy
+  year: 2019
+  month: 9
+  doi: 10.23919/AEIT.2019.8893373
+  url: https://ieeexplore.ieee.org/abstract/document/8893373
+  pdf: https://elib.dlr.de/129944/1/AIET_SMP_camera_ready.pdf
+  topics: [other]
+- type: journal
+  authors: E. Recayte, F. Lázaro, and G. Liva
+  title: Caching in Heterogeneous Satellite Networks with Fountain Codes
+  venue: Int. J. Satellite Communications and Networking (Wiley)
+  year: 2019
+  month: 8
+  doi: 10.1002/sat.1323
+  url: https://onlinelibrary.wiley.com/doi/abs/10.1002/sat.1323
+  topics: [fountain]
+- type: conference
+  authors: F. Clazzer, A. Munari, G. Liva, F. Lázaro, Č. Stefanović, and P. Popovski
+  title: 'From 5G to 6G: Has the time for modern random access come?'
+  venue: 6G Summit, Levi, Finland
+  year: 2019
+  month: 3
+  arxiv: '1903.03063'
+  topics: [random-access]
+- type: conference
+  authors: E. Recayte, F. Lázaro, and G. Liva
+  title: Caching at the edge with LT codes
+  venue: 2018 Int. Symp. on Topics in Coding (ISTC), Hong Kong, China
+  year: 2018
+  month: 12
+  doi: 10.1109/ISTC.2018.8625271
+  url: https://ieeexplore.ieee.org/abstract/document/8625271
+  arxiv: '1810.07081'
+  topics: [fountain]
+- type: conference
+  authors: A. Severinson, A. Graell i Amat, E. Rosnes, F. Lázaro, and G. Liva
+  title: A droplet approach based on Raptor codes for distributed computing with straggling servers
+  venue: 2018 Int. Symp. on Topics in Coding (ISTC), Hong Kong, China
+  year: 2018
+  month: 12
+  doi: 10.1109/ISTC.2018.8625292
+  url: https://ieeexplore.ieee.org/abstract/document/8625292
+  arxiv: '1810.03488'
+  topics: [fountain]
+- type: conference
+  authors: E. Recayte, F. Lázaro, and G. Liva
+  title: Caching at the edge with fountain codes
+  venue: ASMS/SPSC 2018, Berlin, Germany
+  year: 2018
+  month: 9
+  doi: 10.1109/ASMS-SPSC.2018.8510726
+  url: https://ieeexplore.ieee.org/abstract/document/8510726
+  arxiv: '1807.05619'
+  topics: [fountain]
+- type: journal
+  authors: F. Lázaro, R. Raulefs, W. Wang, F. Clazzer, and S. Plass
+  title: 'VHF Data Exchange System (VDES): an enabling technology for maritime communications'
+  venue: CEAS Space Journal (Springer)
+  year: 2018
+  month: 7
+  doi: 10.1007/s12567-018-0214-8
+  url: https://link.springer.com/article/10.1007/s12567-018-0214-8
+  topics: [other]
+- type: conference
+  authors: Č. Stefanović, F. Lázaro, and P. Popovski
+  title: Frameless ALOHA with reliability-latency guarantees
+  venue: Globecom 2017, Singapore
+  year: 2017
+  month: 12
+  doi: 10.1109/GLOCOM.2017.8254242
+  url: https://ieeexplore.ieee.org/abstract/document/8254242
+  arxiv: '1709.02177'
+  topics: [random-access]
+- type: journal
+  authors: F. Lázaro, G. Liva, and G. Bauch
+  title: 'Inactivation decoding of LT and Raptor codes: Analysis and code design'
+  venue: IEEE Transactions on Communications, vol. 65, no. 10
+  year: 2017
+  month: 10
+  doi: 10.1109/TCOMM.2017.2715805
+  url: https://ieeexplore.ieee.org/abstract/document/7949022
+  arxiv: '1706.05814'
+  topics: [fountain]
+- type: conference
+  authors: F. Lázaro and Č. Stefanović
+  title: Finite-length analysis of frameless ALOHA
+  venue: SCC 2017, Hamburg, Germany
+  year: 2017
+  month: 6
+  url: https://ieeexplore.ieee.org/abstract/document/7938002
+  arxiv: '1610.09182'
+  topics: [random-access]
+- type: conference
+  authors: F. Lázaro
+  title: Decentralized Power Control for Slotted Spread Spectrum Aloha with Successive Interference Cancellation
+  venue: SCC 2017, Hamburg, Germany
+  year: 2017
+  month: 6
+  url: https://ieeexplore.ieee.org/abstract/document/7938038
+  arxiv: '1610.09215'
+  topics: [random-access]
+- type: conference
+  authors: F. Clazzer, F. Lázaro, G. Liva, and M. Marchese
+  title: Detection and Combining Techniques for Asynchronous Random Access with Time Diversity
+  venue: SCC 2017, Hamburg, Germany
+  year: 2017
+  month: 6
+  url: https://ieeexplore.ieee.org/abstract/document/7938004
+  arxiv: '1604.06221'
+  topics: [random-access]
+- type: journal
+  authors: F. Lázaro and Č. Stefanović
+  title: Finite-Length Analysis of Frameless ALOHA with Multi-User Detection
+  venue: IEEE Communications Letters, vol. 21, no. 4
+  year: 2017
+  month: 4
+  doi: 10.1109/LCOMM.2016.2643633
+  url: https://ieeexplore.ieee.org/abstract/document/7795167
+  arxiv: '1612.06646'
+  topics: [random-access]
+- type: conference
+  authors: F. Lázaro, G. Liva, E. Paolini, and G. Bauch
+  title: Bounds on the error probability of Raptor codes
+  venue: Globecom 2016, Washington, DC, USA
+  year: 2016
+  month: 12
+  doi: 10.1109/GLOCOM.2016.7841639
+  url: https://ieeexplore.ieee.org/abstract/document/7841639
+  arxiv: '1604.07560'
+  topics: [fountain]
+- type: journal
+  authors: F. Lázaro, E. Paolini, G. Liva, and G. Bauch
+  title: Distance Spectrum of Fixed-Rate Raptor Codes with Linear Random Precoders
+  venue: IEEE Journal on Selected Areas in Communications, vol. 34, no. 2
+  year: 2016
+  month: 2
+  doi: 10.1109/JSAC.2015.2504281
+  url: https://ieeexplore.ieee.org/abstract/document/7339429
+  arxiv: '1511.00562'
+  topics: [fountain]
+- type: journal
+  authors: A. Arcidiacono, D. Finocchiaro, F. Collard, S. Scalise, F. Lázaro, R. De Gaudenzi, S. Cioni, N. Alagha, and M. Andrenacci
+  title: 'From S‐band mobile interactive multimedia to fixed satellite interactive multimedia: making satellite interactivity affordable at Ku‐band and Ka‐band'
+  venue: Int. J. Satellite Communications and Networking (Wiley)
+  year: 2015
+  month: 11
+  doi: 10.1002/sat.1158
+  url: https://onlinelibrary.wiley.com/doi/abs/10.1002/sat.1158
+  topics: [other]
+- type: conference
+  authors: F. Lázaro, G. Liva, and G. Bauch
+  title: Inactivation decoding analysis for LT codes
+  venue: 2015 Allerton Conf. on Commun., Ctrl., and Comp., Monticello, IL, USA
+  year: 2015
+  month: 9
+  doi: 10.1109/ALLERTON.2015.7446996
+  url: https://ieeexplore.ieee.org/abstract/document/7446996
+  arxiv: '1510.08364'
+  topics: [fountain]
+- type: conference
+  authors: F. Clazzer, F. Lázaro, and S. Plass
+  title: New receiver algorithms for satellite AIS
+  venue: DGLR 2015, Rostock, Germany
+  year: 2015
+  month: 9
+  pdf: https://www.dglr.de/publikationen/2015/370034.pdf
+  topics: [other]
+- type: conference
+  authors: F. Lázaro, E. Paolini, G. Liva, and G. Bauch
+  title: On The Weight Distribution of Fixed-Rate Raptor Codes
+  venue: ISIT 2015, Hong Kong, China
+  year: 2015
+  month: 6
+  doi: 10.1109/ISIT.2015.7282983
+  url: https://ieeexplore.ieee.org/abstract/document/7282983
+  arxiv: '1502.01567'
+  topics: [fountain]
+- type: conference
+  authors: A. Hassanin, F. Lázaro, and S. Plass
+  title: An advanced AIS receiver using a priori information
+  venue: Oceans 2015, Genova, Italy
+  year: 2015
+  month: 5
+  doi: 10.1109/OCEANS-Genova.2015.7271475
+  url: https://ieeexplore.ieee.org/abstract/document/7271475
+  pdf: https://elib.dlr.de/102802/1/PID3655657.pdf
+  topics: [other]
+- type: conference
+  authors: F. Lázaro, G. Liva, and G. Bauch
+  title: Enhancing the LT Component of Raptor Codes
+  venue: SCC 2015, Hamburg, Germany
+  year: 2015
+  month: 2
+  url: https://ieeexplore.ieee.org/document/7052108
+  topics: [fountain]
+- type: conference
+  authors: F. Lázaro, G. Liva, and G. Bauch
+  title: LT code design for inactivation decoding
+  venue: ITW 2014, Hobart, Tasmania, Australia
+  year: 2014
+  month: 11
+  doi: 10.1109/ITW.2014.6970870
+  url: https://ieeexplore.ieee.org/abstract/document/6970870
+  pdf: https://elib.dlr.de/97635/1/LT_under_ML.pdf
+  topics: [fountain]
+- type: conference
+  authors: F. Clazzer, A. Munari, M. Berioli, and F. Lázaro
+  title: On the Characterization of AIS Traffic at the Satellite
+  venue: Oceans 2014, Taipei, Taiwan
+  year: 2014
+  month: 4
+  doi: 10.1109/OCEANS-TAIPEI.2014.6964425
+  url: https://ieeexplore.ieee.org/abstract/document/6964425
+  pdf: https://elib.dlr.de/88477/
+  topics: [random-access]
+- type: journal
+  authors: F. Lázaro, F. Rossetto, and G. Bauch
+  title: Time Interference Alignment via Delay Offset for Long Delay Networks
+  venue: IEEE Transactions on Communications, vol. 62, no. 2
+  year: 2014
+  month: 2
+  doi: 10.1109/TCOMM.2013.122113.130245
+  url: https://ieeexplore.ieee.org/abstract/document/6698275
+  arxiv: '1111.3204'
+  topics: [other]
+- type: journal
+  authors: F. Lázaro, G. Garrammone, and G. Liva
+  title: Parallel Concatenation of Non-Binary Linear Random Fountain Codes with Maximum Distance Separable Codes
+  venue: IEEE Transactions on Communications, vol. 61, no. 10
+  year: 2013
+  month: 10
+  doi: 10.1109/TCOMM.2013.090513.120834
+  url: https://ieeexplore.ieee.org/abstract/document/6600705
+  arxiv: '1909.08545'
+  topics: [fountain]
+- type: conference
+  authors: G. Garrammone and F. Lázaro
+  title: On Fragmentation for Fountain Codes
+  venue: SCC 2013, Munich, Germany
+  year: 2013
+  month: 2
+  url: https://ieeexplore.ieee.org/abstract/document/6469348
+  topics: [other]
+- type: conference
+  authors: B. Matuz, F. Lázaro, and G. Liva
+  title: On the Application of the Baum-Welch Algorithm for Modeling the Land Mobile Satellite Channel
+  venue: Globecom 2011, Houston, Texas, USA
+  year: 2011
+  month: 12
+  doi: 10.1109/GLOCOM.2011.6133807
+  url: https://ieeexplore.ieee.org/abstract/document/6133807
+  arxiv: '1111.3200'
+  topics: [other]
+- type: conference
+  authors: F. Lázaro and F. Rossetto
+  title: On the Derivation of Optimal Partial Successive Interference Cancellation
+  venue: Globecom 2011, Houston, Texas, USA
+  year: 2011
+  month: 12
+  doi: 10.1109/GLOCOM.2011.6133804
+  url: https://ieeexplore.ieee.org/document/6133804
+  pdf: https://elib.dlr.de/74365/1/On_the_Derivation_of_Optimal_Partial_Successive_Interference_Cancellation.pdf
+  topics: [other]
+- type: conference
+  authors: F. Lázaro and G. Liva
+  title: On the concatenation of non-binary random linear fountain codes with maximum distance separable codes
+  venue: ICC 2011, Kyoto, Japan
+  year: 2011
+  month: 6
+  doi: 10.1109/icc.2011.5963275
+  url: https://ieeexplore.ieee.org/abstract/document/5963275
+  arxiv: '1111.3166'
+  topics: [fountain]
+- type: conference
+  authors: T. Heyn, E. Eberlein, D. Arndt, B. Matuz, F. Lázaro, R. Prieto-Cerdeira, and J. Rivera-Castro
+  title: 'Mobile satellite channel with angle diversity: the MiLADY project'
+  venue: EUCAP 2010, Barcelona, Spain
+  year: 2010
+  month: 4
+  url: https://ieeexplore.ieee.org/abstract/document/5505650
+  pdf: https://elib.dlr.de/63611/2/MILADY_EuCAP2010_v11_researchgate.pdf
+  topics: [other]

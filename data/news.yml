@@ -1,0 +1,16 @@
+# News items for the home page, newest first is not required (they are sorted).
+# date: YYYY-MM     text: may contain HTML links
+- date: 2026-11
+  text: 'New preprint: <a href="https://arxiv.org/abs/2611.26395">Non-binary detector error models</a>, which represent circuit-level Pauli noise exactly and give smaller decoding graphs.'
+- date: 2026-11
+  text: 'New preprint: <a href="https://arxiv.org/abs/2611.30654">Quantum cyclic XYZ stabilizer codes</a>.'
+- date: 2026-10
+  text: 'New preprint: <a href="https://arxiv.org/abs/2610.41413">Real-time BP decoding of a high-rate QEC code</a>, an FPGA decoder for a [[512, 174, 8]] quantum LDPC code.'
+- date: 2026-07
+  text: 'New preprint: <a href="https://arxiv.org/abs/2607.14988">Quantum XYZ stabilizer codes</a>, a generalisation of CSS codes with X-, Y- and Z-type checks.'
+- date: 2026-03
+  text: 'Two new decoding preprints: <a href="https://arxiv.org/abs/2603.05381">thresholds with standalone BP on surface codes</a> and <a href="https://arxiv.org/abs/2603.21730">neural belief-matching for topological codes</a>.'
+- date: 2025-09
+  text: 'Published in IEEE Transactions on Communications: <a href="https://doi.org/10.1109/TCOMM.2025.3548035">Timely status updates in slotted ALOHA networks with energy harvesting</a>.'
+- date: 2025-09
+  text: 'New preprint: <a href="https://arxiv.org/abs/2509.02373">Tree algorithms for set reconciliation</a>.'
