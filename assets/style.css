@@ -150,3 +150,16 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--surface); padding: 6px 10px; z-index: 10; }
 .skip:focus { left: 8px; }
+
+/* BibTeX panel */
+.pub-links a[aria-expanded="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.bib { position: relative; margin-top: 8px; }
+.bib pre {
+  margin: 0; padding: 12px 14px; overflow-x: auto; font: 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 6px; color: var(--text);
+}
+.bib-copy {
+  position: absolute; top: 8px; right: 8px; font: 500 12px/1 var(--sans); padding: 5px 9px; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--text);
+}
+.bib-copy:hover { border-color: var(--accent); color: var(--accent); }

@@ -7,6 +7,7 @@
 <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e6b73'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='bold' fill='white' text-anchor='middle'%3EFL%3C/text%3E%3C/svg%3E">
+<script src="assets/site.js" defer></script>
 
 <title>Quantum error correction · Francisco Lázaro</title>
 <meta name="description" content="Research on quantum error correction by Francisco Lázaro and his group at DLR: decoders, noise models and quantum code constructions.">
@@ -42,15 +43,94 @@
   <section>
     <h2>Publications</h2>
     <h3 class="pub-heading">Preprints <span class="count">6</span></h3>
-<ol class="pubs"><li class="pub"><span class="pub-title">Non-binary detector error models</span><span class="pub-authors">S. Tinelli, <strong>F. Lázaro</strong>, and F. García Herrero</span><span class="pub-venue"><em>arXiv:2611.26395</em>, Nov 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2611.26395">arXiv</a></span></li>
-<li class="pub"><span class="pub-title">Quantum cyclic XYZ stabilizer codes</span><span class="pub-authors">A. Baldelli, <strong>F. Lázaro</strong>, D. Orsucci, and M. Battaglioni</span><span class="pub-venue"><em>arXiv:2611.30654</em>, Nov 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2611.30654">arXiv</a></span></li>
-<li class="pub"><span class="pub-title">Real-time BP decoding of a high-rate QEC code</span><span class="pub-authors">A. Kell, D. Herr, D. Bascones García, A. Paler, D. Orsucci, <strong>F. Lázaro</strong>, and F. García Herrero</span><span class="pub-venue"><em>arXiv:2610.41413</em>, Oct 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2610.41413">arXiv</a></span></li>
-<li class="pub"><span class="pub-title">Quantum XYZ stabilizer codes</span><span class="pub-authors">A. Baldelli, D. Orsucci, <strong>F. Lázaro</strong>, and M. Battaglioni</span><span class="pub-venue"><em>arXiv:2607.14988</em>, Jul 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2607.14988">arXiv</a></span></li>
-<li class="pub"><span class="pub-title">Neural belief-matching decoding for topological quantum error correction codes</span><span class="pub-authors">L. Menti and <strong>F. Lázaro</strong></span><span class="pub-venue"><em>arXiv:2603.21730</em>, Mar 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2603.21730">arXiv</a></span></li>
-<li class="pub"><span class="pub-title">Achieving thresholds via standalone belief propagation on surface codes</span><span class="pub-authors">P. Hack, L. Menti, <strong>F. Lázaro</strong>, and A. Paler</span><span class="pub-venue"><em>arXiv:2603.05381</em>, Mar 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2603.05381">arXiv</a></span></li></ol>
+<ol class="pubs"><li class="pub" id="tinelli2026nonbinary"><span class="pub-title">Non-binary detector error models</span><span class="pub-authors">S. Tinelli, <strong>F. Lázaro</strong>, and F. García Herrero</span><span class="pub-venue"><em>arXiv:2611.26395</em>, Nov 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2611.26395">arXiv</a><a class="bib-toggle" href="bib/tinelli2026nonbinary.bib" download aria-expanded="false" aria-controls="bib-tinelli2026nonbinary">BibTeX</a></span><div class="bib" id="bib-tinelli2026nonbinary" hidden><pre>@misc{tinelli2026nonbinary,
+  author = {Tinelli, S. and L{\&#x27;a}zaro, F. and Garc{\&#x27;\i}a Herrero, F.},
+  title = {Non-binary detector error models},
+  year = {2026},
+  month = nov,
+  eprint = {2611.26395},
+  archivePrefix = {arXiv},
+  note = {arXiv:2611.26395}
+}
+</pre><button type="button" class="bib-copy">Copy</button></div></li>
+<li class="pub" id="baldelli2026cyclic"><span class="pub-title">Quantum cyclic XYZ stabilizer codes</span><span class="pub-authors">A. Baldelli, <strong>F. Lázaro</strong>, D. Orsucci, and M. Battaglioni</span><span class="pub-venue"><em>arXiv:2611.30654</em>, Nov 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2611.30654">arXiv</a><a class="bib-toggle" href="bib/baldelli2026cyclic.bib" download aria-expanded="false" aria-controls="bib-baldelli2026cyclic">BibTeX</a></span><div class="bib" id="bib-baldelli2026cyclic" hidden><pre>@misc{baldelli2026cyclic,
+  author = {Baldelli, A. and L{\&#x27;a}zaro, F. and Orsucci, D. and Battaglioni, M.},
+  title = {Quantum cyclic {XYZ} stabilizer codes},
+  year = {2026},
+  month = nov,
+  eprint = {2611.30654},
+  archivePrefix = {arXiv},
+  note = {arXiv:2611.30654}
+}
+</pre><button type="button" class="bib-copy">Copy</button></div></li>
+<li class="pub" id="kell2026realtime"><span class="pub-title">Real-time BP decoding of a high-rate QEC code</span><span class="pub-authors">A. Kell, D. Herr, D. Bascones García, A. Paler, D. Orsucci, <strong>F. Lázaro</strong>, and F. García Herrero</span><span class="pub-venue"><em>arXiv:2610.41413</em>, Oct 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2610.41413">arXiv</a><a class="bib-toggle" href="bib/kell2026realtime.bib" download aria-expanded="false" aria-controls="bib-kell2026realtime">BibTeX</a></span><div class="bib" id="bib-kell2026realtime" hidden><pre>@misc{kell2026realtime,
+  author = {Kell, A. and Herr, D. and Bascones Garc{\&#x27;\i}a, D. and Paler, A. and Orsucci, D. and L{\&#x27;a}zaro, F. and Garc{\&#x27;\i}a Herrero, F.},
+  title = {Real-time {BP} decoding of a high-rate {QEC} code},
+  year = {2026},
+  month = oct,
+  eprint = {2610.41413},
+  archivePrefix = {arXiv},
+  note = {arXiv:2610.41413}
+}
+</pre><button type="button" class="bib-copy">Copy</button></div></li>
+<li class="pub" id="baldelli2026xyz"><span class="pub-title">Quantum XYZ stabilizer codes</span><span class="pub-authors">A. Baldelli, D. Orsucci, <strong>F. Lázaro</strong>, and M. Battaglioni</span><span class="pub-venue"><em>arXiv:2607.14988</em>, Jul 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2607.14988">arXiv</a><a class="bib-toggle" href="bib/baldelli2026xyz.bib" download aria-expanded="false" aria-controls="bib-baldelli2026xyz">BibTeX</a></span><div class="bib" id="bib-baldelli2026xyz" hidden><pre>@misc{baldelli2026xyz,
+  author = {Baldelli, A. and Orsucci, D. and L{\&#x27;a}zaro, F. and Battaglioni, M.},
+  title = {Quantum {XYZ} stabilizer codes},
+  year = {2026},
+  month = jul,
+  eprint = {2607.14988},
+  archivePrefix = {arXiv},
+  note = {arXiv:2607.14988}
+}
+</pre><button type="button" class="bib-copy">Copy</button></div></li>
+<li class="pub" id="menti2026neural"><span class="pub-title">Neural belief-matching decoding for topological quantum error correction codes</span><span class="pub-authors">L. Menti and <strong>F. Lázaro</strong></span><span class="pub-venue"><em>arXiv:2603.21730</em>, Mar 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2603.21730">arXiv</a><a class="bib-toggle" href="bib/menti2026neural.bib" download aria-expanded="false" aria-controls="bib-menti2026neural">BibTeX</a></span><div class="bib" id="bib-menti2026neural" hidden><pre>@misc{menti2026neural,
+  author = {Menti, L. and L{\&#x27;a}zaro, F.},
+  title = {Neural belief-matching decoding for topological quantum error correction codes},
+  year = {2026},
+  month = mar,
+  eprint = {2603.21730},
+  archivePrefix = {arXiv},
+  note = {arXiv:2603.21730}
+}
+</pre><button type="button" class="bib-copy">Copy</button></div></li>
+<li class="pub" id="hack2026achieving"><span class="pub-title">Achieving thresholds via standalone belief propagation on surface codes</span><span class="pub-authors">P. Hack, L. Menti, <strong>F. Lázaro</strong>, and A. Paler</span><span class="pub-venue"><em>arXiv:2603.05381</em>, Mar 2026.</span><span class="pub-links"><a href="https://arxiv.org/abs/2603.05381">arXiv</a><a class="bib-toggle" href="bib/hack2026achieving.bib" download aria-expanded="false" aria-controls="bib-hack2026achieving">BibTeX</a></span><div class="bib" id="bib-hack2026achieving" hidden><pre>@misc{hack2026achieving,
+  author = {Hack, P. and Menti, L. and L{\&#x27;a}zaro, F. and Paler, A.},
+  title = {Achieving thresholds via standalone belief propagation on surface codes},
+  year = {2026},
+  month = mar,
+  eprint = {2603.05381},
+  archivePrefix = {arXiv},
+  note = {arXiv:2603.05381}
+}
+</pre><button type="button" class="bib-copy">Copy</button></div></li></ol>
 <h3 class="pub-heading">Journal articles <span class="count">2</span></h3>
-<ol class="pubs"><li class="pub"><span class="pub-title">Classical product code constructions for quantum Calderbank-Shor-Steane codes</span><span class="pub-authors">D. Ostrev, D. Orsucci, <strong>F. Lázaro</strong>, and B. Matuz</span><span class="pub-venue"><em>Quantum, vol. 8, p. 1420</em>, Jul 2024.</span><span class="pub-links"><a href="https://quantum-journal.org/papers/q-2024-07-22-1420/">DOI</a><a href="https://arxiv.org/abs/2209.13474">arXiv</a></span></li>
-<li class="pub"><span class="pub-title">Optimal Single-Shot Decoding of Quantum Codes</span><span class="pub-authors">A. Cumitini, S. Tinelli, B. Matuz, <strong>F. Lázaro</strong>, and L. Barletta</span><span class="pub-venue"><em>IEEE Communications Letters, vol. 28, no. 6, pp. 1243–1247</em>, Jun 2024.</span><span class="pub-links"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10477410">DOI</a><a href="https://arxiv.org/abs/2310.18138">arXiv</a></span></li></ol>
+<ol class="pubs"><li class="pub" id="ostrev2024classical"><span class="pub-title">Classical product code constructions for quantum Calderbank-Shor-Steane codes</span><span class="pub-authors">D. Ostrev, D. Orsucci, <strong>F. Lázaro</strong>, and B. Matuz</span><span class="pub-venue"><em>Quantum</em>, vol. 8, p. 1420, Jul 2024.</span><span class="pub-links"><a href="https://doi.org/10.22331/q-2024-07-22-1420">Quantum</a><a href="https://arxiv.org/abs/2209.13474">arXiv</a><a class="bib-toggle" href="bib/ostrev2024classical.bib" download aria-expanded="false" aria-controls="bib-ostrev2024classical">BibTeX</a></span><div class="bib" id="bib-ostrev2024classical" hidden><pre>@article{ostrev2024classical,
+  author = {Ostrev, D. and Orsucci, D. and L{\&#x27;a}zaro, F. and Matuz, B.},
+  title = {Classical product code constructions for quantum {Calderbank-Shor-Steane} codes},
+  journal = {Quantum},
+  volume = {8},
+  pages = {1420},
+  year = {2024},
+  month = jul,
+  doi = {10.22331/q-2024-07-22-1420},
+  eprint = {2209.13474},
+  archivePrefix = {arXiv}
+}
+</pre><button type="button" class="bib-copy">Copy</button></div></li>
+<li class="pub" id="cumitini2024optimal"><span class="pub-title">Optimal Single-Shot Decoding of Quantum Codes</span><span class="pub-authors">A. Cumitini, S. Tinelli, B. Matuz, <strong>F. Lázaro</strong>, and L. Barletta</span><span class="pub-venue"><em>IEEE Communications Letters</em>, vol. 28, no. 6, pp. 1243–1247, Jun 2024.</span><span class="pub-links"><a href="https://doi.org/10.1109/LCOMM.2024.3380079">IEEE Xplore</a><a href="https://arxiv.org/abs/2310.18138">arXiv</a><a class="bib-toggle" href="bib/cumitini2024optimal.bib" download aria-expanded="false" aria-controls="bib-cumitini2024optimal">BibTeX</a></span><div class="bib" id="bib-cumitini2024optimal" hidden><pre>@article{cumitini2024optimal,
+  author = {Cumitini, A. and Tinelli, S. and Matuz, B. and L{\&#x27;a}zaro, F. and Barletta, L.},
+  title = {Optimal Single-Shot Decoding of Quantum Codes},
+  journal = {IEEE Communications Letters},
+  volume = {28},
+  number = {6},
+  pages = {1243--1247},
+  year = {2024},
+  month = jun,
+  doi = {10.1109/LCOMM.2024.3380079},
+  eprint = {2310.18138},
+  archivePrefix = {arXiv}
+}
+</pre><button type="button" class="bib-copy">Copy</button></div></li></ol>
   </section>
 </main>
 <footer>
